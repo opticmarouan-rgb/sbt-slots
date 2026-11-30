@@ -1,5 +1,7 @@
 [
  {
+  "first": "first/34.jpg",
+  "length": "01:23",
   "slot": 1,
   "video": 34,
   "file": "34-Frank-Hayes.mp4",
@@ -14,6 +16,8 @@
   "cover": "covers/34.jpg"
  },
  {
+  "first": "first/05.jpg",
+  "length": "01:01",
   "slot": 2,
   "video": 5,
   "file": "05-Teddy-Roosevelt.mp4",
@@ -28,6 +32,8 @@
   "cover": "covers/05.jpg"
  },
  {
+  "first": "first/28.jpg",
+  "length": "01:10",
   "slot": 3,
   "video": 28,
   "file": "28-Ghost-Army.mp4",
@@ -42,6 +48,8 @@
   "cover": "covers/28.jpg"
  },
  {
+  "first": "first/10.jpg",
+  "length": "01:08",
   "slot": 4,
   "video": 10,
   "file": "10-Kentucky-Meat-Shower.mp4",
@@ -56,6 +64,8 @@
   "cover": "covers/10.jpg"
  },
  {
+  "first": "first/08.jpg",
+  "length": "01:08",
   "slot": 5,
   "video": 8,
   "file": "08-Annie-Taylor.mp4",
@@ -70,6 +80,8 @@
   "cover": "covers/08.jpg"
  },
  {
+  "first": "first/09.jpg",
+  "length": "01:05",
   "slot": 6,
   "video": 9,
   "file": "09-Mike-Headless-Chicken.mp4",
@@ -84,6 +96,8 @@
   "cover": "covers/09.jpg"
  },
  {
+  "first": "first/29.jpg",
+  "length": "01:01",
   "slot": 7,
   "video": 29,
   "file": "29-Cardiff-Giant.mp4",
@@ -98,6 +112,8 @@
   "cover": "covers/29.jpg"
  },
  {
+  "first": "first/25.jpg",
+  "length": "01:25",
   "slot": 8,
   "video": 25,
   "file": "25-Mauro-Prosperi.mp4",
@@ -112,6 +128,8 @@
   "cover": "covers/25.jpg"
  },
  {
+  "first": "first/19.jpg",
+  "length": "01:04",
   "slot": 9,
   "video": 19,
   "file": "19-Charles-Joughin.mp4",
@@ -126,6 +144,8 @@
   "cover": "covers/19.jpg"
  },
  {
+  "first": "first/15.jpg",
+  "length": "01:06",
   "slot": 10,
   "video": 15,
   "file": "15-Roy-Sullivan.mp4",
@@ -140,6 +160,8 @@
   "cover": "covers/15.jpg"
  },
  {
+  "first": "first/03.jpg",
+  "length": "01:09",
   "slot": 11,
   "video": 3,
   "file": "03-Pig-War.mp4",
@@ -154,6 +176,8 @@
   "cover": "covers/03.jpg"
  },
  {
+  "first": "first/26.jpg",
+  "length": "01:24",
   "slot": 12,
   "video": 26,
   "file": "26-Alcatraz-1962.mp4",
@@ -168,6 +192,8 @@
   "cover": "covers/26.jpg"
  },
  {
+  "first": "first/12.jpg",
+  "length": "01:05",
   "slot": 13,
   "video": 12,
   "file": "12-Mona-Lisa-Theft.mp4",
@@ -182,6 +208,8 @@
   "cover": "covers/12.jpg"
  },
  {
+  "first": "first/13.jpg",
+  "length": "01:04",
   "slot": 14,
   "video": 13,
   "file": "13-William-Rankin.mp4",
@@ -196,6 +224,8 @@
   "cover": "covers/13.jpg"
  },
  {
+  "first": "first/35.jpg",
+  "length": "01:23",
   "slot": 15,
   "video": 35,
   "file": "35-Harrison-Okene.mp4",
@@ -210,6 +240,8 @@
   "cover": "covers/35.jpg"
  },
  {
+  "first": "first/20.jpg",
+  "length": "01:04",
   "slot": 16,
   "video": 20,
   "file": "20-Great-Impostor.mp4",
@@ -224,6 +256,8 @@
   "cover": "covers/20.jpg"
  },
  {
+  "first": "first/36.jpg",
+  "length": "01:35",
   "slot": 17,
   "video": 36,
   "file": "36-Boy-Jones.mp4",
@@ -238,6 +272,8 @@
   "cover": "covers/36.jpg"
  },
  {
+  "first": "first/27.jpg",
+  "length": "01:26",
   "slot": 18,
   "video": 27,
   "file": "27-Owney-Mail-Dog.mp4",
@@ -252,6 +288,8 @@
   "cover": "covers/27.jpg"
  },
  {
+  "first": "first/24.jpg",
+  "length": "01:20",
   "slot": 19,
   "video": 24,
   "file": "24-Captain-of-Kopenick.mp4",
@@ -266,6 +304,8 @@
   "cover": "covers/24.jpg"
  },
  {
+  "first": "first/31.jpg",
+  "length": "01:01",
   "slot": 20,
   "video": 31,
   "file": "31-Ann-Hodges.mp4",
@@ -280,6 +320,8 @@
   "cover": "covers/31.jpg"
  },
  {
+  "first": "first/16.jpg",
+  "length": "01:10",
   "slot": 21,
   "video": 16,
   "file": "16-Great-Panjandrum.mp4",
@@ -294,6 +336,8 @@
   "cover": "covers/16.jpg"
  },
  {
+  "first": "first/21.jpg",
+  "length": "01:11",
   "slot": 22,
   "video": 21,
   "file": "21-Defenestration-of-Prague.mp4",
@@ -308,6 +352,8 @@
   "cover": "covers/21.jpg"
  },
  {
+  "first": "first/11.jpg",
+  "length": "01:05",
   "slot": 23,
   "video": 11,
   "file": "11-Bat-Bomb.mp4",
@@ -322,6 +368,8 @@
   "cover": "covers/11.jpg"
  },
  {
+  "first": "first/04.jpg",
+  "length": "01:04",
   "slot": 24,
   "video": 4,
   "file": "04-Thomas-Blood.mp4",
@@ -336,6 +384,8 @@
   "cover": "covers/04.jpg"
  },
  {
+  "first": "first/33.jpg",
+  "length": "01:32",
   "slot": 25,
   "video": 33,
   "file": "33-Emperor-Norton.mp4",
@@ -350,6 +400,8 @@
   "cover": "covers/33.jpg"
  },
  {
+  "first": "first/23.jpg",
+  "length": "01:21",
   "slot": 26,
   "video": 23,
   "file": "23-Exploding-Whale.mp4",
@@ -364,6 +416,8 @@
   "cover": "covers/23.jpg"
  },
  {
+  "first": "first/06.jpg",
+  "length": "01:08",
   "slot": 27,
   "video": 6,
   "file": "06-Poon-Lim.mp4",
@@ -378,6 +432,8 @@
   "cover": "covers/06.jpg"
  },
  {
+  "first": "first/14.jpg",
+  "length": "01:04",
   "slot": 28,
   "video": 14,
   "file": "14-Jack-the-Signalman.mp4",
@@ -392,6 +448,8 @@
   "cover": "covers/14.jpg"
  },
  {
+  "first": "first/18.jpg",
+  "length": "01:05",
   "slot": 29,
   "video": 18,
   "file": "18-Pascal-Payet.mp4",
@@ -406,6 +464,8 @@
   "cover": "covers/18.jpg"
  },
  {
+  "first": "first/02.jpg",
+  "length": "01:13",
   "slot": 30,
   "video": 2,
   "file": "02-Lake-Peigneur.mp4",
@@ -420,6 +480,8 @@
   "cover": "covers/02.jpg"
  },
  {
+  "first": "first/32.jpg",
+  "length": "01:29",
   "slot": 31,
   "video": 32,
   "file": "32-Project-Pigeon.mp4",
@@ -434,6 +496,8 @@
   "cover": "covers/32.jpg"
  },
  {
+  "first": "first/17.jpg",
+  "length": "01:08",
   "slot": 32,
   "video": 17,
   "file": "17-Tulip-Mania.mp4",
@@ -448,6 +512,8 @@
   "cover": "covers/17.jpg"
  },
  {
+  "first": "first/30.jpg",
+  "length": "01:02",
   "slot": 33,
   "video": 30,
   "file": "30-CSS-Shenandoah.mp4",
@@ -462,6 +528,8 @@
   "cover": "covers/30.jpg"
  },
  {
+  "first": "first/22.jpg",
+  "length": "01:21",
   "slot": 34,
   "video": 22,
   "file": "22-Cher-Ami.mp4",
@@ -476,6 +544,8 @@
   "cover": "covers/22.jpg"
  },
  {
+  "first": "first/01.jpg",
+  "length": "01:29",
   "slot": 35,
   "video": 1,
   "file": "01-Molasses.mp4",
