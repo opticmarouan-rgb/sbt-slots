@@ -87,7 +87,11 @@ function render() {
     const el = document.createElement('div');
     el.className = 'card' + (status[s.slot] ? ' done' : '') + (s === nextSlot ? ' next' : '');
     el.innerHTML = `
-      <img class="cover" src="${v.cover}" alt="">
+      <div style="flex:none;width:96px;font-size:11px;text-align:center;color:#6b635a">
+        <img class="cover" src="${v.first}" alt="First frame">
+        <div style="margin:2px 0 8px">In TikTok's list<br><b style="font-size:14px;color:#1d1a17">${v.length}</b></div>
+        <img class="cover" style="width:60px;height:107px" src="${v.cover}" alt="Cover"><div>Cover</div>
+      </div>
       <div class="info">
         <div>${s === nextSlot ? '<span class="tag">Next</span> ' : ''}${tag ? `<span class="tag warn">${tag}</span> ` : ''}${status[s.slot] ? '<span class="tag ok">Scheduled</span>' : ''}</div>
         <p class="title">${String(v.video).padStart(2, '0')} · ${v.title}</p>
@@ -96,6 +100,7 @@ function render() {
         <div class="btns">
           <button class="main" data-a="copy">Copy caption</button>
           <button data-a="share">${has ? 'Share video' : 'Video not loaded'}</button>
+          <button class="main full" data-a="savevid">${has ? 'Save this video to phone' : 'Video not loaded'}</button>
           <button data-a="cover">Save cover</button>
           <select data-a="swap" aria-label="Swap video">${slots.map(o => `<option value="${o.video}" ${o.video === v.video ? 'selected' : ''}>Swap: ${String(o.video).padStart(2, '0')}</option>`).join('')}</select>
           <button class="full" data-a="done">${status[s.slot] ? 'Undo scheduled' : 'Mark as scheduled ✓'}</button>
@@ -122,6 +127,10 @@ async function act(a, s, v) {
     const blob = await (await fetch(v.cover)).blob(); const f = new File([blob], `cover-${v.video}.jpg`, { type: 'image/jpeg' });
     if (navigator.canShare && navigator.canShare({ files: [f] }) && /Android|iPhone/i.test(navigator.userAgent)) await navigator.share({ files: [f] }).catch(() => {});
     else download(f);
+  } else if (a === 'savevid') {
+    const f = videos[v.video]; if (!f) return toast('Tap "Load videos" first');
+    download(new File([f], v.file, { type: 'video/mp4' }));
+    toast('Saving: wait for the download to finish');
   } else if (a === 'share') {
     const f = videos[v.video]; if (!f) return toast('Tap "Load videos" first');
     // Always re-wrap with an explicit video/mp4 type: Android's file picker sometimes gives an empty type,
@@ -136,7 +145,7 @@ async function act(a, s, v) {
     }
   }
 }
-function download(f) { const u = URL.createObjectURL(f), l = document.createElement('a'); l.href = u; l.download = f.name; l.click(); setTimeout(() => URL.revokeObjectURL(u), 5000); }
+function download(f) { const u = URL.createObjectURL(f), l = document.createElement('a'); l.href = u; l.download = f.name; l.click(); setTimeout(() => URL.revokeObjectURL(u), 120000); }
 
 $('#pick').onchange = async e => {
   let n = 0;
